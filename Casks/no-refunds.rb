@@ -1,6 +1,6 @@
 cask "no-refunds" do
-  version "0.1.1"
-  sha256 "2ba149a31ca520b1acb5e2ae957f5c1c4530240654658d54a347444fcd1b4bc7"
+  version "0.1.2"
+  sha256 "de33938d5e77003a3204171d79a063e1e61da831d525f6d76e010f3350f3786d"
 
   url "https://github.com/smokey18/no-refunds/releases/download/v#{version}/No-Refunds.zip"
   name "No Refunds"

@@ -1,6 +1,6 @@
 cask "contrail" do
-  version "0.1.0"
-  sha256 "a979af30bc17e1f94c0599ab855d53479e96f022a427c8e26649deccb39c07a2"
+  version "0.1.1"
+  sha256 "ccfd17eb874f1afa8aa03fc7c22628fc42e1581e994a7616c38d54c55f789ae7"
 
   url "https://github.com/smokey18/contrail/releases/download/v#{version}/Contrail.zip"
   name "Contrail"

@@ -1,10 +1,10 @@
 cask "undrop" do
-  version "0.1.0"
-  sha256 "9a87cc00f86dec117bb6a4336214166667e4fc24b3605de80221f21790125164"
+  version "0.2.0"
+  sha256 "6b1365300f284cb55edd6ba56c4c59fb8c8cc31d97f07383c2725cc0262a3de7"
 
   url "https://github.com/smokey18/undrop/releases/download/v#{version}/Undrop.zip"
   name "Undrop"
-  desc "Undo for your local MySQL databases"
+  desc "Undo for your local databases"
   homepage "https://github.com/smokey18/undrop"
 
   depends_on arch: :arm64
